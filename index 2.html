@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#15191d">
+<title>SHINGAL TAXI | تكسي شنكال</title>
+<style>
+:root{--ink:#15191d;--gold:#f5be36;--bg:#f3f5f6;--white:#fff;--muted:#727b84;--line:#e4e8eb;--green:#16845b;--red:#c34343;--blue:#2769a8;--shadow:0 8px 28px #17212b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+header{background:var(--ink);color:white;padding:17px 16px;position:sticky;top:0;z-index:5;box-shadow:var(--shadow)}
+.head{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:22px;font-weight:900;letter-spacing:1px}.tag{font-size:11px;color:var(--gold);margin-top:4px}.headright{display:flex;align-items:center;gap:8px}.demo{font-size:11px;border:1px solid #ffffff40;padding:7px 10px;border-radius:20px;color:#f5d98b}
+.shell{max-width:1180px;margin:18px auto;padding:0 13px 35px;display:grid;grid-template-columns:215px 1fr;gap:15px}
+aside{background:white;border:1px solid var(--line);border-radius:17px;padding:12px;height:max-content;position:sticky;top:86px}
+.navtitle{font-size:11px;color:var(--muted);padding:8px 9px}.nav{width:100%;border:0;background:transparent;text-align:right;padding:12px 11px;border-radius:11px;color:#333;font-weight:700;margin:2px 0}.nav.active{background:#fff4d5;color:#5d4300}.nav span{display:inline-block;width:25px}
+main{min-width:0}.page{display:none}.page.active{display:block}.pagehead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin:3px 2px 14px}.pagehead h1{font-size:23px;margin:0 0 5px}.muted{color:var(--muted);font-size:12px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow);margin-bottom:13px;min-width:0}.card h3{font-size:16px;margin:0 0 12px}.stat{padding:14px}.stat b{font-size:24px;display:block;margin:6px 0}.stat span{font-size:12px;color:var(--muted)}.stat .ico{font-size:19px}
+label{display:block;font-size:12px;font-weight:700;margin:12px 0 6px}input,select,textarea{width:100%;border:1px solid #dce1e5;border-radius:10px;padding:11px 12px;background:white;color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:#d5a21e;box-shadow:0 0 0 3px #f5be3625}textarea{min-height:75px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.btn{border:0;border-radius:10px;padding:11px 14px;font-weight:700}.primary{background:var(--ink);color:white}.gold{background:var(--gold);color:#211b0c}.soft{background:#f0f2f4;color:#303840}.success{background:#e3f4ec;color:#126a48}.danger{background:#fbe9e9;color:#9e3030}.outline{border:1px solid var(--line);background:white;color:var(--ink)}.btn.small{font-size:11px;padding:7px 9px}.btn:disabled{opacity:.4;cursor:not-allowed}
+.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.pill{display:inline-block;padding:5px 9px;border-radius:20px;font-size:10px;background:#fff2cc;color:#664c0b;white-space:nowrap}.pill.green{background:#e1f3e9;color:#146543}.pill.red{background:#fae6e6;color:#9b3030}.pill.blue{background:#e6f0fa;color:#225a8d}
+.item{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:9px;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.item strong{font-size:13px}.item p{margin:5px 0 0;font-size:11px;color:var(--muted);line-height:1.6}.itemright{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}.empty{padding:20px;text-align:center;color:var(--muted);font-size:12px;background:#fafafa;border-radius:12px;margin-top:9px}
+.notice{background:#fff8e6;border:1px solid #f4e2ae;padding:11px;border-radius:11px;color:#705718;font-size:11px;line-height:1.8;margin-top:10px}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1px solid var(--line);background:white;padding:9px 12px;border-radius:9px;font-size:12px}.tab.active{background:var(--ink);color:white}
+.service{border:1px solid var(--line);background:white;border-radius:12px;padding:13px;flex:1;text-align:center;font-weight:bold}.service.active{border:2px solid var(--gold);background:#fff9e8}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:11px;background:#fafafa}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#15191d;color:white;padding:12px 17px;border-radius:12px;z-index:20;box-shadow:var(--shadow);font-size:12px;max-width:90%;display:none}
+.modalback{position:fixed;inset:0;background:#10182088;display:none;align-items:center;justify-content:center;padding:14px;z-index:15}.modal{background:white;border-radius:17px;padding:18px;width:min(520px,100%);max-height:90vh;overflow:auto}.modalhead{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:#eee;border-radius:50%;width:30px;height:30px}
+.mapfake{height:145px;background:linear-gradient(135deg,#e8eee9,#f7f4e9);border:1px dashed #bac5bb;border-radius:13px;display:flex;align-items:center;justify-content:center;text-align:center;color:#5d6d61;font-size:12px;padding:15px}
+footer{text-align:center;color:#879099;font-size:10px;padding:16px}
+@media(max-width:760px){.shell{display:block;margin-top:12px}aside{position:static;display:flex;overflow:auto;gap:5px;padding:7px;margin-bottom:12px}.navtitle{display:none}.nav{white-space:nowrap;width:auto;padding:10px}.nav span{width:auto;margin-left:4px}.grid{grid-template-columns:1fr}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.pagehead h1{font-size:20px}.head{align-items:flex-start}.demo{display:none}}
+</style>
+</head>
+<body>
+<header><div class="head"><div><div class="brand">SHINGAL TAXI</div><div class="tag">مشوارك علينا · سنجار وما حولها</div></div><div class="headright"><span class="demo">نسخة تجريبية تفاعلية</span><button class="btn gold small" onclick="resetDemo()">إعادة ضبط</button></div></div></header>
+<div class="shell">
+<aside>
+<div class="navtitle">القائمة الرئيسية</div>
+<button class="nav active" data-page="passenger"><span>🚕</span> الراكب</button>
+<button class="nav" data-page="driver"><span>🧑‍✈️</span> السائق</button>
+<button class="nav" data-page="garage"><span>🏘️</span> الكراجات</button>
+<button class="nav" data-page="trips"><span>🛣️</span> الرحلات والنفرات</button>
+<button class="nav" data-page="bookings"><span>🎫</span> الحجوزات</button>
+<button class="nav" data-page="admin"><span>⚙️</span> لوحة الإدارة</button>
+<button class="nav" data-page="finance"><span>💰</span> الحسابات</button>
+<button class="nav" data-page="support"><span>🔔</span> التنبيهات والشكاوى</button>
+<div class="navtitle">الحساب التجريبي</div>
+<div class="notice" style="margin:5px">التبديل بين الصفحات يحاكي أدوار المستخدمين. لا توجد حسابات حقيقية في هذا الإصدار.</div>
+</aside>
+<main>
+<section class="page active" id="passenger">
+<div class="pagehead"><div><h1>احجز مشوارك</h1><div class="muted">اختر كراج قريتك ووجهتك ونوع الرحلة.</div></div><span class="pill green">الدفع النقدي · IQD</span></div>
+<div class="grid">
+<div class="card">
+<h3>🚕 طلب تكسي أو نفرات</h3>
+<label>كراج الانطلاق</label><select id="pGarage"></select>
+<label>الوجهة</label><select id="pDestination"></select>
+<label>نوع الخدمة</label><div class="row"><button class="service" id="taxiChoice" onclick="setService('taxi')">🚖 تكسي خاص</button><button class="service active" id="sharedChoice" onclick="setService('shared')">👥 نفرات</button></div>
+<div class="row"><div><label>عدد المقاعد</label><select id="pSeats"><option>1</option><option>2</option><option>3</option><option>4</option></select></div><div><label>موعد الرحلة</label><select id="pWhen"><option value="now">الآن</option><option value="scheduled">حجز مسبق</option></select></div></div>
+<div id="scheduleWrap" class="hidden"><label>تاريخ ووقت الرحلة</label><input id="pSchedule" type="datetime-local"></div>
+<label>ملاحظة للسائق (اختياري)</label><input id="pNote" placeholder="مثلاً: قرب السوق">
+<button class="btn primary" style="width:100%;margin-top:15px" onclick="createRequest()">تأكيد طلب الرحلة</button>
+<div class="notice">طلب التكسي يخضع للتسعيرة المعتمدة. النفرات تعتمد على الرحلات المنشورة والموافق عليها من الإدارة.</div>
+</div>
+<div class="card">
+<h3>📍 كراج الانطلاق</h3><div class="mapfake">📍 نقطة تجمع الكراج<br>يتم إدخال الموقع الدقيق بعد التحقق الميداني</div>
+<div id="garageInfo" class="notice">اختر كراجاً لعرض الخدمات وحالته.</div>
+<h3 style="margin-top:17px">رحلات متاحة للحجز</h3><div id="availableTrips"></div>
+</div>
+</div>
+<div class="card"><h3>رحلاتي وطلباتي</h3><div id="myRequests"></div></div>
+</section>
+
+<section class="page" id="driver">
+<div class="pagehead"><div><h1>منطقة السائق</h1><div class="muted">حالة السائق، الكراج الأساسي، الطابور والرحلات.</div></div><span class="pill">وضع تجريبي</span></div>
+<div class="grid">
+<div class="card"><h3>🪪 ملف السائق</h3>
+<label>اسم السائق التجريبي</label><input id="dName" value="سائق تجريبي">
+<label>الكراج الأساسي</label><select id="dGarage"></select>
+<label>نوع المركبة</label><select id="dVehicle"><option>صالون</option><option>ستيشن</option><option>فان</option><option>باص صغير</option></select>
+<label>رقم المركبة (تجريبي)</label><input id="dPlate" placeholder="مثلاً: 22-أ-12345">
+<label>حالة اعتماد السائق</label><select id="dApproval"><option value="pending">بانتظار الموافقة</option><option value="approved">معتمد (محاكاة)</option><option value="rejected">مرفوض</option></select>
+<div class="actions"><button class="btn primary" onclick="saveDriver()">حفظ ملف السائق</button><button class="btn soft" onclick="toggleOnline()" id="onlineBtn">تفعيل التوفر</button></div>
+<div id="driverStatusMsg" class="notice">لا يستقبل السائق رحلات إلا بعد الاعتماد وتفعيل التوفر.</div></div>
+<div class="card"><h3>⏳ طابور الكراج</h3><div class="grid3"><div class="stat"><span>ترتيبك</span><b id="queuePosition">—</b></div><div class="stat"><span>السائقون المتاحون</span><b id="onlineCount">0</b></div><div class="stat"><span>حالة الطابور</span><b id="queueState">مفتوح</b></div></div><div id="queueList"></div><div class="notice">الطابور هنا محاكاة محلية. النظام النهائي يحدد الدور من الخادم ويمنع التلاعب.</div></div>
+</div>
+<div class="grid">
+<div class="card"><h3>➕ نشر رحلة نفرات</h3>
+<label>من كراج</label><select id="tripGarage"></select><label>إلى</label><select id="tripDestination"></select>
+<div class="row"><div><label>السعر للنفر (د.ع)</label><input id="tripFare" type="number" min="0" placeholder="مثلاً 15000"></div><div><label>عدد المقاعد الكلي</label><select id="tripTotalSeats"><option>4</option><option>5</option><option>6</option><option>7</option><option>12</option></select></div></div>
+<label>موعد الانطلاق</label><input id="tripTime" type="datetime-local">
+<button class="btn primary" style="width:100%;margin-top:14px" onclick="proposeTrip()">إرسال السعر والرحلة للمراجعة</button>
+<div class="notice">لا تظهر الرحلة للركاب قبل موافقة الإدارة على السعر والتفاصيل.</div></div>
+<div class="card"><h3>🚘 طلبات السائق</h3><div id="driverRequests"></div></div>
+</div>
+</section>
+
+<section class="page" id="garage">
+<div class="pagehead"><div><h1>الكراجات الإلكترونية</h1><div class="muted">كراج مستقل لكل قرية أو منطقة، ويمكن إضافة قرى جديدة.</div></div><button class="btn gold" onclick="openGarageModal()">＋ إضافة كراج</button></div>
+<div class="grid3" id="garageCards"></div>
+<div class="card"><h3>تفاصيل الكراج المحدد</h3><div id="garageDetails" class="muted">اختر كراجاً من البطاقات لعرض التفاصيل.</div></div>
+</section>
+
+<section class="page" id="trips">
+<div class="pagehead"><div><h1>الرحلات والنفرات</h1><div class="muted">مراجعة أسعار السائقين وإدارة الرحلات المعتمدة.</div></div></div>
+<div class="tabs"><button class="tab active" onclick="filterTrips('all',this)">الكل</button><button class="tab" onclick="filterTrips('pending',this)">بانتظار الموافقة</button><button class="tab" onclick="filterTrips('approved',this)">معتمدة</button><button class="tab" onclick="filterTrips('rejected',this)">مرفوضة</button></div>
+<div class="card"><div id="tripManagement"></div></div>
+</section>
+
+<section class="page" id="bookings">
+<div class="pagehead"><div><h1>الحجوزات والمقاعد</h1><div class="muted">متابعة حجوزات النفرات والرحلات المجدولة.</div></div></div>
+<div class="card"><h3>كل الحجوزات</h3><div id="bookingList"></div></div>
+</section>
+
+<section class="page" id="admin">
+<div class="pagehead"><div><h1>لوحة الإدارة المركزية</h1><div class="muted">مؤشرات تشغيلية وإدارة الطلبات والكراجات والموافقات.</div></div><span class="pill red">صلاحية مدير تجريبية</span></div>
+<div class="grid3">
+<div class="card stat"><span>إجمالي الطلبات</span><b id="sRequests">0</b><span>كل طلبات الركاب</span></div>
+<div class="card stat"><span>الكراجات النشطة</span><b id="sGarages">0</b><span>كراج إلكتروني</span></div>
+<div class="card stat"><span>رحلات معتمدة</span><b id="sTrips">0</b><span>نفرات منشورة</span></div>
+<div class="card stat"><span>حجوزات المقاعد</span><b id="sBookings">0</b><span>حجوزات تجريبية</span></div>
+<div class="card stat"><span>سائقون متاحون</span><b id="sDrivers">0</b><span>حالة محلية</span></div>
+<div class="card stat"><span>شكاوى مفتوحة</span><b id="sComplaints">0</b><span>تحتاج متابعة</span></div>
+</div>
+<div class="grid">
+<div class="card"><h3>طلبات التكسي</h3><div id="adminRequests"></div></div>
+<div class="card"><h3>مراجعة السائقين</h3><div id="adminDrivers"></div></div>
+</div>
+<div class="card"><h3>إدارة إعدادات الكراج</h3><div id="adminGarageList"></div></div>
+<div class="notice">أدوار الإدارة النهائية: Super Admin، مدير العمليات، مدير كراج، الدعم، المالية. عزل صلاحيات كل كراج يجب تنفيذه بقواعد الخادم قبل الإطلاق.</div>
+</section>
+
+<section class="page" id="finance">
+<div class="pagehead"><div><h1>الحسابات والتقارير</h1><div class="muted">سجل الأجور النقدية وحسابات الرحلات التجريبية.</div></div></div>
+<div class="grid3">
+<div class="card stat"><span>قيمة أجور الطلبات</span><b id="totalFare">0</b><span>دينار عراقي</span></div>
+<div class="card stat"><span>إيرادات مسجلة</span><b id="totalPaid">0</b><span>دينار عراقي</span></div>
+<div class="card stat"><span>مستحقات معلقة</span><b id="totalDue">0</b><span>دينار عراقي</span></div>
+</div>
+<div class="card"><h3>تسجيل دفعة نقدية</h3><div class="row"><div><label>رقم الطلب</label><select id="payRequest"></select></div><div><label>المبلغ المدفوع (د.ع)</label><input id="payAmount" type="number" min="0" placeholder="المبلغ"></div></div><button class="btn primary" style="margin-top:12px" onclick="recordPayment()">تسجيل الدفعة</button></div>
+<div class="card"><h3>سجل المعاملات</h3><div id="transactions"></div></div>
+</section>
+
+<section class="page" id="support">
+<div class="pagehead"><div><h1>التنبيهات والدعم</h1><div class="muted">تنبيهات النظام والشكاوى والتقييمات.</div></div></div>
+<div class="grid">
+<div class="card"><h3>✍️ إرسال شكوى أو ملاحظة</h3><label>نوع الملاحظة</label><select id="complaintType"><option>شكوى على سائق</option><option>مشكلة في الحجز</option><option>مشكلة في السعر</option><option>اقتراح تطوير</option><option>أخرى</option></select><label>التفاصيل</label><textarea id="complaintText" placeholder="اكتب التفاصيل هنا..."></textarea><button class="btn primary" style="margin-top:12px" onclick="addComplaint()">إرسال</button></div>
+<div class="card"><h3>🔔 مركز التنبيهات</h3><div id="notifications"></div></div>
+</div>
+<div class="card"><h3>الشكاوى والمتابعة</h3><div id="complaintList"></div></div>
+<div class="card"><h3>⭐ تقييم رحلة</h3><div class="row"><div><label>رقم الطلب</label><select id="rateRequest"></select></div><div><label>التقييم</label><select id="rating"><option value="5">5 نجوم</option><option value="4">4 نجوم</option><option value="3">3 نجوم</option><option value="2">نجمتان</option><option value="1">نجمة</option></select></div></div><label>تعليق (اختياري)</label><input id="ratingComment" placeholder="اكتب رأيك"><button class="btn primary" style="margin-top:12px" onclick="rateRide()">حفظ التقييم</button></div>
+</section>
+</main></div>
+<footer>SHINGAL TAXI · نموذج أولي محلي لاختبار سير العمل · لا يمثل خدمة نقل فعلية</footer>
+<div class="toast" id="toast"></div>
+<div class="modalback" id="modal"><div class="modal"><div class="modalhead"><h3 id="modalTitle">إضافة كراج</h3><button class="close" onclick="closeModal()">×</button></div><div id="modalBody"></div></div></div>
+<script>
+const seedGarages=[
+ {id:'g-q',name:'القحطانية',status:'active',services:['taxi','shared'],queue:true,manager:'مدير تجريبي',meeting:'غير محدد ميدانياً'},
+ {id:'g-s',name:'مركز سنجار',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-sn',name:'سنوني',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-kh',name:'خانصور',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-d',name:'دوهولا',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-b',name:'بورك',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-z',name:'زورافا',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-k',name:'كوهبل',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-tb',name:'تل بنات',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-tq',name:'تل قصب',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-ss',name:'سيبا شيخ خدر',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'},
+ {id:'g-tz',name:'تل عزير',status:'active',services:['taxi','shared'],queue:true,manager:'غير معيّن',meeting:'غير محدد ميدانياً'}
+];
+const defaults={garages:seedGarages,requests:[],trips:[],bookings:[],payments:[],complaints:[],notifications:[{id:1,text:'مرحباً بك في النسخة التجريبية من SHINGAL TAXI.',time:new Date().toLocaleString('ar-IQ')}],ratings:[],driver:{name:'سائق تجريبي',garageId:'g-q',vehicle:'صالون',plate:'',approval:'pending',online:false}};
+let db=load(),service='shared',tripFilter='all',selectedGarage=null;
+function load(){try{return JSON.parse(localStorage.getItem('shingalTaxiDemo'))||structuredClone(defaults)}catch(e){return JSON.parse(JSON.stringify(defaults))}}
+function save(){localStorage.setItem('shingalTaxiDemo',JSON.stringify(db));renderAll()}
+function id(prefix){return prefix+'-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,6)}
+function money(n){return Number(n||0).toLocaleString('en-US')+' د.ع'}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(t){let el=document.getElementById('toast');el.textContent=t;el.style.display='block';clearTimeout(window._toastTimer);window._toastTimer=setTimeout(()=>el.style.display='none',2800)}
+function notify(text){db.notifications.unshift({id:id('n'),text,time:new Date().toLocaleString('ar-IQ')})}
+function garageName(gid){return db.garages.find(g=>g.id===gid)?.name||'كراج غير معروف'}
+function serviceName(s){return s==='taxi'?'تكسي خاص':'نفرات'}
+function statusPill(s){let map={pending:'بانتظار الموافقة',approved:'معتمد',rejected:'مرفوض',searching:'قيد البحث',accepted:'تم قبول الطلب',completed:'مكتمل',cancelled:'ملغي',active:'نشط',paused:'متوقف'};return `<span class="pill ${s==='approved'||s==='active'||s==='completed'?'green':s==='rejected'||s==='cancelled'?'red':'blue'}">${map[s]||s}</span>`}
+function page(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===p));document.querySelectorAll('.nav').forEach(x=>x.classList.toggle('active',x.dataset.page===p));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>page(b.dataset.page));
+function fillSelect(el,arr,first){let old=el.value;el.innerHTML=(first?`<option value="">${first}</option>`:'')+arr.map(x=>`<option value="${esc(x.value)}">${esc(x.label)}</option>`).join('');if(arr.some(x=>x.value===old))el.value=old}
+function populate(){
+ let gs=db.garages;['pGarage','dGarage','tripGarage'].forEach(id=>fillSelect(document.getElementById(id),gs.map(g=>({value:g.id,label:g.name}))));
+ ['pDestination','tripDestination'].forEach(id=>fillSelect(document.getElementById(id),gs.map(g=>({value:g.name,label:g.name}))));
+}
+function setService(s){service=s;document.getElementById('taxiChoice').classList.toggle('active',s==='taxi');document.getElementById('sharedChoice').classList.toggle('active',s==='shared')}
+document.getElementById('pWhen').onchange=e=>document.getElementById('scheduleWrap').classList.toggle('hidden',e.target.value!=='scheduled');
+document.getElementById('pGarage').onchange=updatePassengerInfo;
+function createRequest(){
+ let gid=document.getElementById('pGarage').value,dest=document.getElementById('pDestination').value;
+ if(!gid||!dest){toast('حدد كراج الانطلاق والوجهة أولاً');return}
+ let g=db.garages.find(x=>x.id===gid);if(!g||g.status!=='active'){toast('هذا الكراج غير متاح حالياً');return}
+ if(g.name===dest){toast('اختر وجهة مختلفة عن كراج الانطلاق');return}
+ let when=document.getElementById('pWhen').value,scheduled=when==='scheduled'?document.getElementById('pSchedule').value:null;
+ if(when==='scheduled'&&!scheduled){toast('حدد موعد الرحلة');return}
+ let req={id:id('R'),garageId:gid,origin:g.name,destination:dest,service, seats:Number(document.getElementById('pSeats').value),when,scheduled,note:document.getElementById('pNote').value.trim(),status:'searching',fare:service==='taxi'?0:0,paid:0,created:new Date().toISOString()};
+ if(service==='shared'){
+   let matching=db.trips.filter(t=>t.status==='approved'&&t.garageId===gid&&t.destination===dest&&t.available>=req.seats);
+   if(matching.length){toast('توجد رحلة نفرات منشورة أدناه؛ احجز مقاعدك منها.');page('passenger');return}
+ }
+ db.requests.push(req);notify(`تم إنشاء طلب ${serviceName(service)} من ${g.name} إلى ${dest}`);save();toast('تم إنشاء الطلب التجريبي بنجاح');
+}
+function updatePassengerInfo(){
+ let g=db.garages.find(x=>x.id===document.getElementById('pGarage').value);if(!g)return;
+ document.getElementById('garageInfo').innerHTML=`<b>${esc(g.name)}</b><br>الحالة: ${g.status==='active'?'يستقبل الطلبات':'متوقف'}<br>الخدمات: ${g.services.map(serviceName).join(' + ')}<br>مدير الكراج: ${esc(g.manager)}<br>نقطة التجمع: ${esc(g.meeting)}`;
+}
+function proposeTrip(){
+ let gid=document.getElementById('tripGarage').value,dest=document.getElementById('tripDestination').value,fare=Number(document.getElementById('tripFare').value),seats=Number(document.getElementById('tripTotalSeats').value),time=document.getElementById('tripTime').value;
+ if(!gid||!dest||!fare||fare<1||!time){toast('أكمل بيانات الرحلة والسعر والموعد');return}
+ if(garageName(gid)===dest){toast('الوجهة يجب أن تختلف عن الانطلاق');return}
+ let t={id:id('T'),garageId:gid,destination:dest,fare,seats,available:seats,time,status:'pending',driver:db.driver.name,created:new Date().toISOString()};
+ db.trips.push(t);notify(`اقتراح رحلة نفرات جديد من ${garageName(gid)} إلى ${dest} يحتاج مراجعة السعر`);save();toast('تم إرسال الرحلة للإدارة للمراجعة');
+}
+function approveTrip(tid,ok){let t=db.trips.find(x=>x.id===tid);if(!t)return;t.status=ok?'approved':'rejected';notify(`تم ${ok?'اعتماد':'رفض'} رحلة ${garageName(t.garageId)} إلى ${t.destination}`);save();toast(ok?'تم اعتماد الرحلة ونشرها':'تم رفض الرحلة')}
+function bookTrip(tid){
+ let t=db.trips.find(x=>x.id===tid);if(!t||t.status!=='approved')return;
+ let n=Number(prompt('كم مقعد تريد حجزه؟','1'));if(!Number.isInteger(n)||n<1||n>t.available){toast('عدد المقاعد غير متاح');return}
+ t.available-=n;let b={id:id('B'),tripId:tid,garageId:t.garageId,from:garageName(t.garageId),to:t.destination,seats:n,total:n*t.fare,status:'confirmed',paid:0,created:new Date().toISOString()};
+ db.bookings.push(b);notify(`تم حجز ${n} مقعد في رحلة ${b.from} إلى ${b.to}`);save();toast('تم تأكيد الحجز التجريبي');
+}
+function saveDriver(){
+ db.driver.name=document.getElementById('dName').value.trim()||'سائق تجريبي';db.driver.garageId=document.getElementById('dGarage').value;db.driver.vehicle=document.getElementById('dVehicle').value;db.driver.plate=document.getElementById('dPlate').value.trim();db.driver.approval=document.getElementById('dApproval').value;
+ if(db.driver.approval!=='approved')db.driver.online=false;
+ save();toast('تم حفظ ملف السائق');
+}
+function toggleOnline(){
+ if(db.driver.approval!=='approved'){toast('لا يمكن تفعيل التوفر قبل اعتماد السائق من الإدارة');return}
+ db.driver.online=!db.driver.online;save();toast(db.driver.online?'أصبحت متاحاً (محاكاة)':'تم إيقاف التوفر');
+}
+function acceptRequest(rid){let r=db.requests.find(x=>x.id===rid);if(!r)return;if(!db.driver.online||db.driver.approval!=='approved'){toast('اعتمد حساب السائق وفعّل التوفر أولاً');return}r.status='accepted';r.driver=db.driver.name;if(r.service==='taxi'&&!r.fare)r.fare=15000;notify(`السائق ${db.driver.name} قبل الطلب ${r.id}`);save();toast('تم قبول الطلب')}
+function completeRequest(rid){let r=db.requests.find(x=>x.id===rid);if(!r)return;r.status='completed';if(!r.fare&&r.service==='taxi')r.fare=15000;notify(`اكتملت الرحلة ${r.id}`);save();toast('تم إنهاء الرحلة')}
+function cancelRequest(rid){let r=db.requests.find(x=>x.id===rid);if(!r)return;r.status='cancelled';notify(`تم إلغاء الطلب ${rid}`);save()}
+function addGarage(){
+ let name=document.getElementById('newGName').value.trim();if(!name){toast('اكتب اسم المنطقة');return}
+ if(db.garages.some(g=>g.name.toLowerCase()===name.toLowerCase())){toast('هذا الكراج موجود مسبقاً');return}
+ let services=[...document.querySelectorAll('.gservice:checked')].map(x=>x.value);if(!services.length){toast('اختر خدمة واحدة على الأقل');return}
+ db.garages.push({id:id('G'),name,status:'active',services,queue:document.getElementById('gQueue').checked,manager:document.getElementById('gManager').value.trim()||'غير معيّن',meeting:document.getElementById('gMeeting').value.trim()||'غير محدد ميدانياً'});
+ notify(`تم إنشاء كراج إلكتروني تجريبي لمنطقة ${name}`);closeModal();save();toast('تمت إضافة الكراج');
+}
+function openGarageModal(){document.getElementById('modalTitle').textContent='إضافة كراج إلكتروني';document.getElementById('modalBody').innerHTML=`
+<label>اسم القرية أو الحي</label><input id="newGName" placeholder="اسم المنطقة">
+<label>الخدمات</label><div class="row"><label><input class="gservice" type="checkbox" value="taxi" checked style="width:auto"> تكسي خاص</label><label><input class="gservice" type="checkbox" value="shared" checked style="width:auto"> نفرات</label></div>
+<label>مدير الكراج</label><input id="gManager" placeholder="اسم المدير أو اتركه فارغاً">
+<label>وصف نقطة التجمع (لا تضع إحداثيات غير مؤكدة)</label><input id="gMeeting" placeholder="تحدد بعد التحقق الميداني">
+<label><input id="gQueue" type="checkbox" checked style="width:auto"> تفعيل طابور السائقين</label>
+<button class="btn primary" style="width:100%;margin-top:14px" onclick="addGarage()">حفظ الكراج</button>`;document.getElementById('modal').style.display='flex'}
+function closeModal(){document.getElementById('modal').style.display='none'}
+function garageStatus(gid){let g=db.garages.find(x=>x.id===gid);if(!g)return;g.status=g.status==='active'?'paused':'active';notify(`تم تغيير حالة كراج ${g.name} إلى ${g.status==='active'?'نشط':'متوقف'}`);save()}
+function setGarageDetail(gid){selectedGarage=gid;let g=db.garages.find(x=>x.id===gid);if(!g)return;document.getElementById('garageDetails').innerHTML=`<b>${esc(g.name)}</b> · ${statusPill(g.status)}<p>الخدمات: ${g.services.map(serviceName).join(' + ')}<br>مدير الكراج: ${esc(g.manager)}<br>الطابور: ${g.queue?'مفعّل':'متوقف'}<br>نقطة التجمع: ${esc(g.meeting)}</p><button class="btn soft small" onclick="garageStatus('${g.id}')">${g.status==='active'?'إيقاف الكراج مؤقتاً':'إعادة تفعيل الكراج'}</button>`}
+function filterTrips(f,el){tripFilter=f;document.querySelectorAll('#trips .tab').forEach(x=>x.classList.remove('active'));el.classList.add('active');renderTrips()}
+function recordPayment(){
+ let rid=document.getElementById('payRequest').value,amount=Number(document.getElementById('payAmount').value);let r=db.requests.find(x=>x.id===rid);
+ if(!r||!amount||amount<1){toast('حدد طلباً ومبلغاً صحيحاً');return}
+ let due=Math.max(0,(r.fare||0)-(r.paid||0));if(amount>due&&due>0){toast('المبلغ أكبر من المتبقي');return}
+ r.paid=(r.paid||0)+amount;db.payments.push({id:id('P'),requestId:rid,amount,time:new Date().toISOString()});notify(`تم تسجيل دفعة نقدية ${money(amount)} للطلب ${rid}`);save();toast('تم تسجيل الدفعة');
+}
+function addComplaint(){let type=document.getElementById('complaintType').value,text=document.getElementById('complaintText').value.trim();if(!text){toast('اكتب تفاصيل الملاحظة');return}db.complaints.push({id:id('C'),type,text,status:'pending',created:new Date().toISOString()});notify('تم استلام شكوى أو ملاحظة جديدة');document.getElementById('complaintText').value='';save();toast('تم إرسال الملاحظة')}
+function resolveComplaint(cid){let c=db.complaints.find(x=>x.id===cid);if(c)c.status='completed';save()}
+function rateRide(){let rid=document.getElementById('rateRequest').value,r=db.requests.find(x=>x.id===rid);if(!r){toast('لا يوجد طلب محدد');return}db.ratings.push({id:id('RT'),requestId:rid,stars:Number(document.getElementById('rating').value),comment:document.getElementById('ratingComment').value.trim()});document.getElementById('ratingComment').value='';save();toast('تم حفظ التقييم التجريبي')}
+function renderAll(){populate();renderPassenger();renderDriver();renderGarages();renderTrips();renderBookings();renderAdmin();renderFinance();renderSupport();updatePassengerInfo()}
+function renderPassenger(){
+ let approved=db.trips.filter(t=>t.status==='approved'&&t.available>0&&t.garageId===document.getElementById('pGarage').value);
+ document.getElementById('availableTrips').innerHTML=approved.length?approved.map(t=>`<div class="item"><div><strong>${esc(garageName(t.garageId))} ← ${esc(t.destination)}</strong><p>${money(t.fare)} للنفر · ${t.available} مقعد متاح<br>${new Date(t.time).toLocaleString('ar-IQ')}</p></div><button class="btn gold small" onclick="bookTrip('${t.id}')">احجز</button></div>`).join(''):'<div class="empty">لا توجد رحلات نفرات معتمدة لهذا الكراج حالياً.</div>';
+ document.getElementById('myRequests').innerHTML=db.requests.length?db.requests.slice().reverse().map(r=>`<div class="item"><div><strong>${esc(r.origin)} ← ${esc(r.destination)}</strong><p>${serviceName(r.service)} · ${r.seats} مقعد · ${r.when==='scheduled'?'موعد مسبق':'الآن'} ${r.scheduled?'· '+new Date(r.scheduled).toLocaleString('ar-IQ'):''}<br>الأجرة: ${r.fare?money(r.fare):'تحدد عند قبول الطلب'} · مدفوع: ${money(r.paid)}</p></div><div class="itemright">${statusPill(r.status)}${['searching','accepted'].includes(r.status)?`<button class="btn danger small" onclick="cancelRequest('${r.id}')">إلغاء</button>`:''}</div></div>`).join(''):'<div class="empty">لا توجد طلبات حتى الآن.</div>';
+}
+function renderDriver(){
+ let d=db.driver;document.getElementById('dName').value=d.name;document.getElementById('dGarage').value=d.garageId;document.getElementById('dVehicle').value=d.vehicle;document.getElementById('dPlate').value=d.plate;document.getElementById('dApproval').value=d.approval;
+ document.getElementById('onlineBtn').textContent=d.online?'إيقاف التوفر':'تفعيل التوفر';document.getElementById('driverStatusMsg').innerHTML=`الاعتماد: ${statusPill(d.approval)}<br>الحالة: ${d.online?'<span class="pill green">متاح</span>':'<span class="pill red">غير متاح</span>'}`;
+ let online=d.online&&d.approval==='approved';document.getElementById('onlineCount').textContent=online?'1':'0';document.getElementById('queuePosition').textContent=online?'1':'—';
+ document.getElementById('queueList').innerHTML=online?`<div class="item"><strong>1. ${esc(d.name)}</strong><span class="pill green">متاح</span></div>`:'<div class="empty">لا يوجد سائق متاح في الطابور التجريبي.</div>';
+ let assigned=db.requests.filter(r=>r.status==='searching'&&r.garageId===d.garageId);
+ document.getElementById('driverRequests').innerHTML=assigned.length?assigned.map(r=>`<div class="item"><div><strong>${esc(r.origin)} ← ${esc(r.destination)}</strong><p>${serviceName(r.service)} · ${r.seats} مقعد</p></div><button class="btn success small" onclick="acceptRequest('${r.id}')">قبول</button></div>`).join(''):'<div class="empty">لا توجد طلبات جديدة في كراجك.</div>';
+}
+function renderGarages(){
+ document.getElementById('garageCards').innerHTML=db.garages.map(g=>`<div class="card"><div style="display:flex;justify-content:space-between;gap:8px"><b>📍 ${esc(g.name)}</b>${statusPill(g.status)}</div><p class="muted">${g.services.map(serviceName).join(' + ')}<br>الطابور: ${g.queue?'مفعّل':'متوقف'}</p><button class="btn soft small" onclick="setGarageDetail('${g.id}')">التفاصيل والإدارة</button></div>`).join('');
+ if(selectedGarage)setGarageDetail(selectedGarage);
+}
+function renderTrips(){
+ let arr=db.trips.filter(t=>tripFilter==='all'||t.status===tripFilter);
+ document.getElementById('tripManagement').innerHTML=arr.length?arr.slice().reverse().map(t=>`<div class="item"><div><strong>${esc(garageName(t.garageId))} ← ${esc(t.destination)}</strong><p>السائق: ${esc(t.driver)} · السعر للنفر: ${money(t.fare)}<br>المقاعد: ${t.available}/${t.seats} متاحة · الموعد: ${new Date(t.time).toLocaleString('ar-IQ')}</p></div><div class="itemright">${statusPill(t.status)}${t.status==='pending'?`<button class="btn success small" onclick="approveTrip('${t.id}',true)">موافقة</button><button class="btn danger small" onclick="approveTrip('${t.id}',false)">رفض</button>`:''}</div></div>`).join(''):'<div class="empty">لا توجد رحلات في هذا التصنيف.</div>';
+}
+function renderBookings(){document.getElementById('bookingList').innerHTML=db.bookings.length?db.bookings.slice().reverse().map(b=>`<div class="item"><div><strong>${esc(b.from)} ← ${esc(b.to)}</strong><p>الحجز: ${b.id} · عدد المقاعد: ${b.seats}<br>الإجمالي: ${money(b.total)} · المدفوع: ${money(b.paid)}</p></div>${statusPill(b.status)}</div>`).join(''):'<div class="empty">لا توجد حجوزات مؤكدة.</div>'}
+function renderAdmin(){
+ document.getElementById('sRequests').textContent=db.requests.length;document.getElementById('sGarages').textContent=db.garages.filter(g=>g.status==='active').length;document.getElementById('sTrips').textContent=db.trips.filter(t=>t.status==='approved').length;document.getElementById('sBookings').textContent=db.bookings.length;document.getElementById('sDrivers').textContent=db.driver.online?1:0;document.getElementById('sComplaints').textContent=db.complaints.filter(c=>c.status==='pending').length;
+ document.getElementById('adminRequests').innerHTML=db.requests.length?db.requests.slice().reverse().map(r=>`<div class="item"><div><strong>${esc(r.origin)} ← ${esc(r.destination)}</strong><p>${serviceName(r.service)} · ${esc(r.id)} · ${r.fare?money(r.fare):'غير محدد'}</p></div><div class="itemright">${statusPill(r.status)}${r.status==='accepted'?`<button class="btn success small" onclick="completeRequest('${r.id}')">إنهاء</button>`:''}</div></div>`).join(''):'<div class="empty">لا توجد طلبات.</div>';
+ document.getElementById('adminDrivers').innerHTML=`<div class="item"><div><strong>${esc(db.driver.name)}</strong><p>${esc(garageName(db.driver.garageId))} · ${esc(db.driver.vehicle)} · ${esc(db.driver.plate||'بدون رقم لوحة')}</p></div><div class="itemright">${statusPill(db.driver.approval)}${db.driver.approval!=='approved'?`<button class="btn success small" onclick="db.driver.approval='approved';save();toast('تم اعتماد السائق تجريبياً')">اعتماد</button>`:''}</div></div>`;
+ document.getElementById('adminGarageList').innerHTML=db.garages.map(g=>`<div class="item"><div><strong>${esc(g.name)}</strong><p>${g.services.map(serviceName).join(' + ')} · ${esc(g.manager)}</p></div><div class="itemright">${statusPill(g.status)}<button class="btn soft small" onclick="garageStatus('${g.id}')">${g.status==='active'?'إيقاف':'تفعيل'}</button></div></div>`).join('');
+}
+function renderFinance(){
+ let fare=db.requests.reduce((s,r)=>s+(r.fare||0),0),paid=db.requests.reduce((s,r)=>s+(r.paid||0),0);document.getElementById('totalFare').textContent=money(fare);document.getElementById('totalPaid').textContent=money(paid);document.getElementById('totalDue').textContent=money(Math.max(0,fare-paid));
+ fillSelect(document.getElementById('payRequest'),db.requests.map(r=>({value:r.id,label:`${r.id} · ${r.origin} إلى ${r.destination}`})),'اختر طلباً');
+ document.getElementById('transactions').innerHTML=db.payments.length?db.payments.slice().reverse().map(p=>`<div class="item"><div><strong>${esc(p.requestId)}</strong><p>${new Date(p.time).toLocaleString('ar-IQ')}</p></div><b>${money(p.amount)}</b></div>`).join(''):'<div class="empty">لا توجد دفعات مسجلة.</div>';
+}
+function renderSupport(){
+ document.getElementById('notifications').innerHTML=db.notifications.length?db.notifications.slice(0,12).map(n=>`<div class="item"><div><strong>${esc(n.text)}</strong><p>${esc(n.time)}</p></div><span class="pill">تنبيه</span></div>`).join(''):'<div class="empty">لا توجد تنبيهات.</div>';
+ document.getElementById('complaintList').innerHTML=db.complaints.length?db.complaints.slice().reverse().map(c=>`<div class="item"><div><strong>${esc(c.type)}</strong><p>${esc(c.text)}</p></div><div class="itemright">${statusPill(c.status)}${c.status==='pending'?`<button class="btn success small" onclick="resolveComplaint('${c.id}')">إغلاق</button>`:''}</div></div>`).join(''):'<div class="empty">لا توجد شكاوى.</div>';
+ fillSelect(document.getElementById('rateRequest'),db.requests.map(r=>({value:r.id,label:`${r.id} · ${r.origin} إلى ${r.destination}`})),'اختر طلباً');
+}
+function resetDemo(){if(!confirm('هل تريد حذف كل بيانات التجربة وإعادتها كما كانت؟'))return;db=JSON.parse(JSON.stringify(defaults));localStorage.removeItem('shingalTaxiDemo');selectedGarage=null;renderAll();toast('تمت إعادة ضبط النسخة التجريبية')}
+function init(){renderAll();document.getElementById('pGarage').value='g-q';document.getElementById('dGarage').value='g-q';document.getElementById('tripGarage').value='g-q';document.getElementById('pDestination').value='مركز سنجار';document.getElementById('tripDestination').value='مركز سنجار';updatePassengerInfo()}
+init();
+</script>
+</body></html>
